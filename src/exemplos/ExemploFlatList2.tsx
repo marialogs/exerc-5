@@ -29,10 +29,21 @@ export default function ExemploFlatList2(){
                 )
             }}
             ListHeaderComponent={()=>{
+                return
+            }}
+
+           
+            ListFooterComponent={()=>{
                 return( 
-                   <Text> style={listaProdutos.length} Lista de Produtos </Text>
+                   <Text>{listaProdutos.length} Produto(s) </Text>
                 )
-            }}/>
+            }} 
+                ItemSeparatorComponent={()=>{
+                    return (
+                        <View style={styles.separador}></View>
+                    )
+                }}
+            />
     )
 }
 
@@ -51,5 +62,10 @@ const styles = StyleSheet.create({
     titulo: {
         fontSize: 30,
         color: '#130074'
+    },
+    separador: {
+        borderWidth: 2,
+        borderColor: 'red',
+        margin: 5
     }
 })
