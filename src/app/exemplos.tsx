@@ -16,10 +16,12 @@ import ExemploSwitch from '../exemplos/ExemploSwitch';
 import ExemploText from '../exemplos/ExemploText';
 import ExemploTextInput from '../exemplos/ExemploTextInput';
 import ExemploView from '../exemplos/ExemploView';
+import ExemploFlatList2 from '@/exemplos/ExemploFlatList2';
 
 // Cada exemplo tem export default e pode ser importado/instanciado isoladamente.
 const EXEMPLOS = [
-  { nome: 'Exemplo TextInput', Componente: ExercicioTextInput }, 
+  { nome: 'Exemplo FlatList2', Componente: ExemploFlatList2 },
+   { nome: 'Exemplo TextInput', Componente: ExercicioTextInput },  
   { nome: 'Exemplo Condicional', Componente: ExemploCondicional }, 
   { nome: 'Text', Componente: ExemploText },
   { nome: 'TextInput', Componente: ExemploTextInput },
